@@ -1,0 +1,5 @@
+{
+  "_como_usar": "Cole o link de cada anúncio do Mercado Livre em 'produtos'. 'categoria' vira o filtro da vitrine e 'parcelas' é opcional. Salve (commit) e a vitrine se atualiza sozinha em alguns minutos.",
+  "_exemplo": { "link": "https://produto.mercadolivre.com.br/MLB-1234567890-bicicleta-aro-29-_JM", "categoria": "Bike 29", "parcelas": 10 },
+  "produtos": []
+}
