@@ -56,8 +56,8 @@ $$('.reveal, .score').forEach((el) => seen.observe(el));
 }
 
 /* ---------- Vitrine (lê data/produtos.json) ----------
-   Hoje o arquivo tem produtos fictícios. Depois, o GitHub Actions
-   vai gerar o mesmo arquivo a partir dos links do Mercado Livre. */
+   Preenchido à mão por enquanto. Com links em data/links.json, o
+   GitHub Actions gera o mesmo arquivo a partir do Mercado Livre. */
 {
   const grid = $('.grid');
   const chips = $('.chips');
@@ -86,6 +86,8 @@ $$('.reveal, .score').forEach((el) => seen.observe(el));
       off.hidden = false;
     }
     $('.btn', li).href = p.link;
+    // Enquanto não há link do anúncio, o botão leva à loja: o texto precisa dizer isso.
+    if (p.link.includes('/_CustId_')) $('.btn', li).firstChild.textContent = 'Ver na loja do Mercado Livre';
     $('.card__ask', li).href = wa(`Olá! Vi no site da Fabikes: ${p.titulo}. Pode me ajudar?`);
     $('.card__ask', li).setAttribute('aria-label', `Tirar dúvida sobre ${p.titulo} no WhatsApp`);
     return li;

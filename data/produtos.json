@@ -1,84 +1,96 @@
 {
-  "atualizado_em": "2026-12-18T09:00:00-03:00",
-  "ficticio": true,
+  "atualizado_em": "2026-12-18T00:00:00-03:00",
+  "ficticio": false,
   "produtos": [
     {
-      "id": "MLB0000000001",
-      "titulo": "Bicicleta Aro 29 Alumínio 21 Marchas Freio a Disco",
-      "categoria": "Bike 29",
-      "preco": 1899.9,
-      "preco_original": 2199.9,
-      "parcelas": 10,
-      "estoque": 4,
-      "frete_gratis": true,
-      "fotos": ["assets/img/p-mtb-29.webp"],
-      "descricao": "Quadro de alumínio, suspensão dianteira e freio a disco mecânico. Pronta para estrada de terra e trilha leve.",
-      "link": "https://www.mercadolivre.com.br/"
-    },
-    {
-      "id": "MLB0000000002",
-      "titulo": "Bicicleta Speed Aro 700 16 Velocidades",
-      "categoria": "Speed",
-      "preco": 3490,
+      "id": "loja-camara-aro-26",
+      "titulo": "2 Câmaras de Ar Bicicleta Aro 26 Bico Grosso 33mm",
+      "categoria": "Peças",
+      "preco": 25.9,
       "preco_original": null,
-      "parcelas": 12,
-      "estoque": 2,
+      "parcelas": null,
+      "estoque": 5,
       "frete_gratis": true,
-      "fotos": ["assets/img/p-speed.webp"],
-      "descricao": "Geometria de estrada, quadro leve e guidão drop para pedal longo no asfalto.",
-      "link": "https://www.mercadolivre.com.br/"
+      "fotos": [
+        "assets/img/ml-camara-aro-26.webp"
+      ],
+      "descricao": "Par de câmaras Veloforce para aro 26, com bico grosso de 33 mm.",
+      "link": "https://lista.mercadolivre.com.br/_CustId_1213422037"
     },
     {
-      "id": "MLB0000000003",
-      "titulo": "Bicicleta Infantil Aro 16 com Rodinhas",
+      "id": "loja-bar-end-gta",
+      "titulo": "Bar End Ergonômico GTA Preto Borracha Alumínio MTB 22.2mm",
+      "categoria": "Peças",
+      "preco": 29.9,
+      "preco_original": null,
+      "parcelas": null,
+      "estoque": null,
+      "frete_gratis": true,
+      "fotos": [
+        "assets/img/ml-bar-end-gta.webp"
+      ],
+      "descricao": "Bar end GTA para MTB, em alumínio e borracha, medida de 22,2 mm.",
+      "link": "https://lista.mercadolivre.com.br/_CustId_1213422037"
+    },
+    {
+      "id": "loja-triciclo-militar",
+      "titulo": "Triciclo Infantil Pro Tork Velotrol Militar Verde Camuflado",
       "categoria": "Infantil",
-      "preco": 549.9,
-      "preco_original": 629.9,
-      "parcelas": 6,
-      "estoque": 7,
-      "frete_gratis": false,
-      "fotos": ["assets/img/p-infantil.webp"],
-      "descricao": "Para os primeiros pedais: rodinhas removíveis, paralama e freio fácil de acionar.",
-      "link": "https://www.mercadolivre.com.br/"
+      "preco": 188.25,
+      "preco_original": null,
+      "parcelas": null,
+      "estoque": null,
+      "frete_gratis": true,
+      "fotos": [
+        "assets/img/ml-triciclo-militar.webp"
+      ],
+      "descricao": "Triciclo infantil Pro Tork verde camuflado, com buzina.",
+      "link": "https://lista.mercadolivre.com.br/_CustId_1213422037"
     },
     {
-      "id": "MLB0000000004",
-      "titulo": "Capacete Ciclismo MTB com Regulagem e Viseira",
-      "categoria": "Acessórios",
-      "preco": 189.9,
+      "id": "loja-triciclo-azul",
+      "titulo": "Triciclo Infantil com Buzina Azul e Amarelo",
+      "categoria": "Infantil",
+      "preco": 188.25,
+      "preco_original": null,
+      "parcelas": null,
+      "estoque": null,
+      "frete_gratis": true,
+      "fotos": [
+        "assets/img/ml-triciclo-azul.webp"
+      ],
+      "descricao": "Triciclo infantil azul e amarelo, com buzina.",
+      "link": "https://lista.mercadolivre.com.br/_CustId_1213422037"
+    },
+    {
+      "id": "loja-guidao-monark",
+      "titulo": "Guidão Modelo Monark Sueco Cromado Antigo S/Varão",
+      "categoria": "Peças",
+      "preco": 39.8,
+      "preco_original": null,
+      "parcelas": null,
+      "estoque": 5,
+      "frete_gratis": true,
+      "fotos": [
+        "assets/img/ml-guidao-monark.webp"
+      ],
+      "descricao": "Guidão cromado no modelo Monark sueco antigo, sem varão.",
+      "link": "https://lista.mercadolivre.com.br/_CustId_1213422037"
+    },
+    {
+      "id": "loja-freio-ferradura",
+      "titulo": "Par Freio Ferradura Alumínio Bike Speed Compatível Caloi 10",
+      "categoria": "Peças",
+      "preco": 69.9,
       "preco_original": null,
       "parcelas": 3,
-      "estoque": 15,
-      "frete_gratis": false,
-      "fotos": ["assets/img/p-capacete.webp"],
-      "descricao": "Casco ventilado, regulagem traseira por roldana e viseira removível.",
-      "link": "https://www.mercadolivre.com.br/"
-    },
-    {
-      "id": "MLB0000000005",
-      "titulo": "Kit Freio a Disco Mecânico Dianteiro e Traseiro 160mm",
-      "categoria": "Peças",
-      "preco": 239.9,
-      "preco_original": 279.9,
-      "parcelas": 4,
-      "estoque": 9,
-      "frete_gratis": false,
-      "fotos": ["assets/img/p-freio.webp"],
-      "descricao": "Pinças, rotores de 160 mm e cabos. A oficina instala e regula para você.",
-      "link": "https://www.mercadolivre.com.br/"
-    },
-    {
-      "id": "MLB0000000006",
-      "titulo": "Bicicleta Urbana Aro 700 Single Speed",
-      "categoria": "Urbana",
-      "preco": 1290,
-      "preco_original": null,
-      "parcelas": 10,
-      "estoque": 3,
+      "estoque": null,
       "frete_gratis": true,
-      "fotos": ["assets/img/p-urbana.webp"],
-      "descricao": "Leve, sem marchas para regular e com selim de couro sintético. Feita para a cidade.",
-      "link": "https://www.mercadolivre.com.br/"
+      "fotos": [
+        "assets/img/ml-freio-ferradura.webp"
+      ],
+      "descricao": "Par de freios ferradura em alumínio para speed, compatível com Caloi 10.",
+      "link": "https://lista.mercadolivre.com.br/_CustId_1213422037"
     }
   ]
 }
